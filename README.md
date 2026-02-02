@@ -1,15 +1,19 @@
 ## Sales Dashboard (Power BI)
 
-### Overview
-Interactive dashboard showing sales performance and trends.
+### Status
+🚧 Dashboard in progress
 
-### KPIs
-- Total Sales
-- Monthly Growth
-- Top Products
+### Planned Analysis
+- Sales performance overview
+- Monthly trends
+- Top products
+- Key KPIs
 
 ### Tools
 - Power BI
 
-### Screenshots
+### Notes
+This repository contains the project structure and analysis plan.
+Dashboard and visuals will be added next.
+
 
