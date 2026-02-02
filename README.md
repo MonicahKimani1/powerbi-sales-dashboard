@@ -12,5 +12,4 @@ Interactive dashboard showing sales performance and trends.
 - Power BI
 
 ### Screenshots
-(Upload dashboard images here)
 
